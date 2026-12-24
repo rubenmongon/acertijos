@@ -33,3 +33,5 @@ main.wide{max-width:980px;text-align:left}.de{display:grid;grid-template-columns
 
 main.c:has(.photo){max-width:760px}.photo{display:flex;align-items:flex-end;gap:1rem;justify-content:center;margin-top:1.5rem}.photo img{max-width:calc(100% - 3rem);height:auto;display:block}
 .dlbtn{flex:none;width:40px;height:40px;border:2px solid #111;border-radius:50%;display:grid;place-items:center;color:#111;text-decoration:none}.dlbtn:hover{background:#e5e5e5}
+
+main.c:has(.tablero){max-width:760px}.tablero{max-width:100%;height:auto;margin-top:1.2rem}#qr img{max-width:360px;width:100%}.code{font:700 3.2rem monospace;letter-spacing:.3rem;margin:.5rem 0}
